@@ -1,0 +1,20 @@
+{
+  "name": "votingsys",
+  "package": "votingsys",
+  "version": "1.0.0",
+  "title": "مكتبة votingsys — مكتبة votingsys للغة APL للغة APL",
+  "description": "مكتبة votingsys للغة APL. كلمات عربية للغة APL تلف حزمة votingsys.",
+  "entry": "votingsys_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "votingsys"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "votingsys"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-votingsys"
+}
