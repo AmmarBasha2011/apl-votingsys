@@ -3,7 +3,7 @@
  "package": "votingsys",
  "version": "1.0.0",
  "title": "مكتبة votingsys للغة APL",
- "description": "مكتبة votingsys للغة APL. كلمات عربية للغة APL تلف حزمة votingsys.",
+ "description": "تحليل التصويت بالتفضيلات والترتيب بأسماء عربية: الجداول والترتيبات.",
  "entry": "votingsys_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
